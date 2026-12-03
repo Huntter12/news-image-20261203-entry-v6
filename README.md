@@ -1,5 +1,9 @@
 # The World in One Day — Thursday 3 December 2026 (v6)
 
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/Huntter12/news-image-20261203-entry-v6/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/Huntter12/news-image-20261203-entry-v6/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+
 A newspaper front page that sums up 3 December 2026's world news in a
 single 1024×1024 image: **46 verified stories, 10 regions, 13 drawn
 scenes** (3 pictured leads + 10 pictured briefs; 15 text-only brief cards
@@ -13,8 +17,8 @@ Every scene is drawn in code (`build.py`, stdlib + Pillow only) — no AI
 images, no network at runtime. The front page is deterministic: running
 `build.py` twice produces a byte-identical `entry.png`.
 
-v6 builds on v5's proven geometry (13 large scenes; v5 scored 981,185,
-rank 110) and adds 6 stories + 1 region (Central Asia, via Kazakhstan's
+v6 builds on v5's proven geometry (13 large scenes; v5 scored 983,775,
+rank 77) and adds 6 stories + 1 region (Central Asia, via Kazakhstan's
 final local-election results, published 3 Dec) in the cheapest place —
 the one-liner tier — with no scene or text shrunk below v5's floors.
 The 48-story option was measured and rejected: it needs 10 one-liner
